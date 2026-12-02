@@ -97,6 +97,9 @@
 [submodule "researchR"]
 	path = researchR
 	url = https://github.com/CTTIR/researchR
+[submodule "reviewStudioR"]
+	path = reviewStudioR
+	url = https://github.com/CTTIR/reviewStudioR
 [submodule "sandtablR"]
 	path = sandtablR
 	url = https://github.com/CTTIR/sandtablR
