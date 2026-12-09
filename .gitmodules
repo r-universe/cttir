@@ -27,10 +27,6 @@
 	path = delphyr
 	url = https://github.com/CTTIR/delphyR
 	subdir = packages/delphyr
-[submodule "delphyrApp"]
-	path = delphyrApp
-	url = https://github.com/CTTIR/delphyR
-	subdir = packages/delphyrApp
 [submodule "dynasimR"]
 	path = dynasimR
 	url = https://github.com/CTTIR/dynasimR
