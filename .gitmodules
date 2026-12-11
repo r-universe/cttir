@@ -114,6 +114,9 @@
 [submodule "songR"]
 	path = songR
 	url = https://github.com/CTTIR/songR
+[submodule "sonographR"]
+	path = sonographR
+	url = https://github.com/CTTIR/sonographR
 [submodule "sorenR"]
 	path = sorenR
 	url = https://github.com/CTTIR/sorenR
