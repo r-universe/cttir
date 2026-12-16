@@ -27,9 +27,12 @@
 	path = delphyr
 	url = https://github.com/CTTIR/delphyR
 	subdir = packages/delphyr
-[submodule "dynasimR"]
-	path = dynasimR
-	url = https://github.com/CTTIR/dynasimR
+[submodule "fracimagR"]
+	path = fracimagR
+	url = https://github.com/CTTIR/fracimagR
+[submodule "gaitR"]
+	path = gaitR
+	url = https://github.com/CTTIR/gaitR
 [submodule "gatekeepR"]
 	path = gatekeepR
 	url = https://github.com/CTTIR/gatekeepR
@@ -54,6 +57,9 @@
 [submodule "hyperspectaculR"]
 	path = hyperspectaculR
 	url = https://github.com/CTTIR/hyperspectaculR
+[submodule "hypervideoR"]
+	path = hypervideoR
+	url = https://github.com/CTTIR/hypervideoR
 [submodule "infercalcR"]
 	path = infercalcR
 	url = https://github.com/CTTIR/infercalcR
@@ -90,15 +96,9 @@
 [submodule "reflowR"]
 	path = reflowR
 	url = https://github.com/CTTIR/reflowR
-[submodule "researchR"]
-	path = researchR
-	url = https://github.com/CTTIR/researchR
 [submodule "revstudR"]
 	path = revstudR
 	url = https://github.com/CTTIR/revstudR
-[submodule "sandtablR"]
-	path = sandtablR
-	url = https://github.com/CTTIR/sandtablR
 [submodule "scimagR"]
 	path = scimagR
 	url = https://github.com/CTTIR/scimagR
@@ -108,9 +108,6 @@
 [submodule "segmantR"]
 	path = segmantR
 	url = https://github.com/CTTIR/segmantR
-[submodule "shieldR"]
-	path = shieldR
-	url = https://github.com/CTTIR/shieldR
 [submodule "songR"]
 	path = songR
 	url = https://github.com/CTTIR/songR
@@ -120,9 +117,18 @@
 [submodule "sorenR"]
 	path = sorenR
 	url = https://github.com/CTTIR/sorenR
+[submodule "tbimagR"]
+	path = tbimagR
+	url = https://github.com/CTTIR/tbimagR
 [submodule "themakR"]
 	path = themakR
 	url = https://github.com/CTTIR/themakR
+[submodule "thoraximagR"]
+	path = thoraximagR
+	url = https://github.com/CTTIR/thoraximagR
 [submodule "tivis.r"]
 	path = tivis.r
 	url = https://github.com/CTTIR/tivis.r
+[submodule "vascimagR"]
+	path = vascimagR
+	url = https://github.com/CTTIR/vascimagR
